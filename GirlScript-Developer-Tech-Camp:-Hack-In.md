@@ -1,8 +1,8 @@
 # GirlScript Developer Tech Camp: Hack-In  
-## Event Coordinator: 
+## Event Coordinator: ABC
 A week-long coding challenge in which the participants build a small-scale project using new technology, for which they will be provided with proper reference material, project goals, and mentorship. The goal of this activity is to encourage community members to learn new technologies and evolve continuously with the ever-evolving tech world.  
 
-We are beginners friendly community and aim to provide extensive mentorship for your journey in the FOSS/OSS world. You can find the technology stack description for the currently available projects, along with the level of proficiency required. The projects mentors may be willing to help you acquire the skills or provide you with the necessary reference materials.
+We are beginners friendly community and aim to provide extensive mentorship for your journey in the FOSS/OSS world. You can find the technology stack description for the currently available projects, along with the level of proficiency required. The project mentors may be willing to help you acquire the skills or provide you with the necessary reference materials.
 
 _Don't hesitate to contact the event coordinator, in case of queries._
 
@@ -37,9 +37,9 @@ Learning Material - Recommended: https://www.youtube.com/playlist?list=PLPV2KyIb
 Learning Material - Recommended https://firebase.google.com/docs/
 
 ### Assignment
-1. Set up Firebase Authentication (Email, Google, or Facebook) and Create a form for taking the name, phone, and email and push it to a realtime database. (All to be done on Web or Android App)
+1. Set up Firebase Authentication (Email, Google, or Facebook) and Create a form for taking the name, phone, and email and push it to a real-time database. (All to be done on Web or Android App)
 
 ## Video Editing - Premiere Pro
 ### Assignment
-1. Learn To keyframe, key framing is a very important self-made tool which is used in order to make your own effects/transitions. Kindly use the link below to learn how to keyframe. https://youtu.be/n9eVnr2grWQ
-2. With the help of key frames make your transitions. Kindly refer the link to seek help in making your own transitions: https://youtu.be/w2-RQxOw2Xg
+1. Learn To keyframe, keyframing is a very important self-made tool which is used in order to make your own effects/transitions. Kindly use the link below to learn how to keyframe. https://youtu.be/n9eVnr2grWQ
+2. With the help of keyframes make your transitions. Kindly refer the link to seek help in making your own transitions: https://youtu.be/w2-RQxOw2Xg
