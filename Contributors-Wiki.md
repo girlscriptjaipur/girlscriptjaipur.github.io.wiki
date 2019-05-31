@@ -6,5 +6,4 @@ We are beginners friendly community and aim to provide extensive mentorship for 
 _[project-description][tech-stack]_
 
 ### Setting up:
-After you have selected a project of your choice, you should mail the maintainers +cc: GirlScript Jaipur (girlscript.jaipur@gmail.com)
-We use Telegram group([@gsjaipur](https://t.me/gsjaipur))
+After you have selected a project of your choice, you should mail the maintainers +cc: GirlScript Jaipur (girlscript.jaipur@gmail.com). We use Telegram group([@gsjaipur](https://t.me/gsjaipur)) as our community interaction platform. 
