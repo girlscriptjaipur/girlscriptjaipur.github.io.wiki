@@ -1,8 +1,9 @@
 # [GirlScript Jaipur](https://girlscript.js.org)
-This repository contains the official website of Girlscript Jaipur.
 
 ## About Us
 GirlScript Jaipur is a not-for-profit community under GirlScript India for Students, Software Developers, IT Professionals, and Entrepreneurs. The organizing team consists of energized individuals from several colleges in Jaipur. We believe in being the force that transforms how Students learn in India. We encourage our members to become the 'students they would want to teach'. GirlScript focuses on beginners and learners. At GirlScript, we try to entertain members from all domains irrespective of their experience, gender, and age through conducting free-of-cost workshops and technical programs. Our aim is to provide everyone with a platform to exchange great ideas and knowledge.
+
+[Website](https://girlscript.js.org) | [Telegram Group](https://t.me/gsjaipur) | [Twitter](https://twitter.com/GSFJaipur) | [LinkedIn](https://www.linkedin.com/company/14574542/) | [Facebook](https://facebook.com/GSFJaipur)
 
 ## Top Contributors of the Month ❤️ 
 [Hitesh Subnani](https://github.com/hiteshsubnani0128)  
@@ -72,8 +73,7 @@ further defined and clarified by project maintainers.
 ### Enforcement
 
 Instances of abusive, harassing, or otherwise, unacceptable behavior may be
-reported by contacting the owner at _**girlscript.jaipur@gmail.com**_  
- All complaints will be reviewed and investigated and will result in a response that
+reported by contacting the owner at _**girlscript.jaipur@gmail.com**_. All complaints will be reviewed and investigated and will result in a response that
 is deemed necessary and appropriate to the circumstances. The project team is
 obligated to maintain confidentiality with regard to the reporter of an incident.
 Further details of specific enforcement policies may be posted separately.
