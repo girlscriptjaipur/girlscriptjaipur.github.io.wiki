@@ -10,7 +10,7 @@ GirlScript Jaipur is a not-for-profit community under GirlScript India for Stude
 
 ***
 
-# Contributors Wiki
+# Contributing
 When contributing to this repository, please first discuss the change you wish to make via issue, email, or any other method with the maintainers of this repository before making a change. Your change will otherwise not be accepted.
 
 Please note we have a code of conduct, please follow it in all your interactions with the project.
