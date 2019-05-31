@@ -1,5 +1,7 @@
 # GirlScript Developer Tech Camp: Hack-In  
+## Event Coordinator: 
 A week-long coding challenge in which the participants build a small-scale project using new technology, for which they will be provided with proper reference material, project goals, and mentorship. The goal of this activity is to encourage community members to learn new technologies and evolve continuously with the ever-evolving tech world.  
+_Do not hesitate to contact the event coordinator, in case of queries._
 
 ## Django - Python Based
 Learning Material - Recommended: https://docs.djangoproject.com/en/2.1/
